@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17152b" />
+  <title>HAPPY NEW YEAR, ANA 🎀</title>
+  <style>
+    :root {
+      --night: #17152b;
+      --ink: #29223d;
+      --pink: #ff8db5;
+      --peach: #ffc18f;
+      --lilac: #b9a5ff;
+      --paper: #fffafc;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--paper);
+      background:
+        radial-gradient(circle at 12% 12%, rgba(255,141,181,.23), transparent 26rem),
+        radial-gradient(circle at 88% 28%, rgba(185,165,255,.22), transparent 28rem),
+        radial-gradient(circle at 50% 100%, rgba(255,193,143,.12), transparent 30rem),
+        var(--night);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      padding: 38px 18px 110px;
+      overflow-x: hidden;
+    }
+    .sparkle {
+      position: fixed; z-index: 0; pointer-events: none; opacity: .7;
+      color: var(--pink); font-size: 17px; animation: drift 8s ease-in-out infinite;
+    }
+    .s1 { top: 12%; left: 7%; } .s2 { top: 24%; right: 8%; animation-delay: -3s; color: var(--peach); }
+    .s3 { top: 67%; left: 4%; animation-delay: -5s; color: var(--lilac); }
+    .s4 { top: 82%; right: 6%; animation-delay: -1s; }
+    @keyframes drift { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-13px) rotate(18deg); } }
+    .wrap { position: relative; z-index: 1; width: min(100%, 790px); margin: 0 auto; }
+    .hero { text-align: center; padding: 18px 8px 30px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px;
+      border: 1px solid rgba(255,255,255,.17); border-radius: 999px;
+      color: #f5cadd; background: rgba(255,255,255,.055);
+      font-size: .72rem; font-weight: 750; letter-spacing: .15em; text-transform: uppercase;
+    }
+    h1 {
+      margin: 20px 0 10px; font-size: clamp(2.45rem, 9vw, 5.1rem); line-height: .98;
+      letter-spacing: -.075em; font-weight: 900;
+      background: linear-gradient(105deg, #fff 8%, #ffb1cb 47%, #ffd09f 78%, #c6b5ff);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      text-wrap: balance;
+    }
+    .subtitle { margin: 0; color: #c7bfd7; font-size: clamp(.9rem, 2.5vw, 1rem); }
+    .date-pill {
+      display: inline-block; margin-top: 20px; padding: 8px 15px; border-radius: 12px;
+      background: rgba(255,141,181,.12); border: 1px solid rgba(255,141,181,.23);
+      color: #ffd5e3; font-size: .85rem; font-weight: 700;
+    }
+    .letter {
+      position: relative; overflow: hidden; padding: clamp(22px, 5vw, 42px);
+      border: 1px solid rgba(255,255,255,.22); border-radius: 27px;
+      background: linear-gradient(145deg, rgba(255,255,255,.97), rgba(255,246,250,.96));
+      color: var(--ink); box-shadow: 0 28px 90px rgba(0,0,0,.28);
+    }
+    .letter::before {
+      content: "✦  ✧  ♡  ✧  ✦"; display: block; margin-bottom: 25px;
+      color: #d88aa9; text-align: center; letter-spacing: .65em; font-size: .85rem;
+    }
+    .letter p { margin: 0 0 23px; font-size: clamp(.98rem, 2.3vw, 1.075rem); line-height: 1.83; overflow-wrap: anywhere; }
+    .letter p:last-child { margin-bottom: 0; }
+    .greeting {
+      color: #b34f7b; font-size: clamp(1.35rem, 4.5vw, 2rem) !important;
+      line-height: 1.25 !important; font-weight: 900; letter-spacing: -.045em;
+      margin-bottom: 25px !important;
+    }
+    .special {
+      margin-top: 32px; padding: 23px 20px; border-radius: 19px;
+      text-align: center; color: #fff;
+      background: linear-gradient(125deg, #b85f8c, #8167b9 58%, #6673b9);
+      box-shadow: 0 12px 30px rgba(129,103,185,.22);
+    }
+    .special p { margin: 0; line-height: 1.75; font-size: clamp(.98rem, 2.3vw, 1.07rem); }
+    .special .achievement { font-weight: 850; font-size: 1.08rem; }
+    .footer { text-align: center; color: #a9a1bb; font-size: .78rem; margin-top: 22px; }
+    .music {
+      position: fixed; z-index: 5; right: max(18px, env(safe-area-inset-right));
+      bottom: max(18px, env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 10px;
+      border: 1px solid rgba(255,255,255,.22); border-radius: 999px; padding: 11px 16px 11px 12px;
+      color: #fff; background: rgba(39,31,62,.92); box-shadow: 0 12px 35px rgba(0,0,0,.3);
+      backdrop-filter: blur(14px); cursor: pointer; font: inherit; font-size: .84rem; font-weight: 750;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .music:hover { transform: translateY(-3px); background: #49365f; }
+    .music:focus-visible { outline: 3px solid #ffc1d6; outline-offset: 4px; }
+    .music-icon { display: grid; place-items: center; width: 29px; height: 29px; border-radius: 50%; background: linear-gradient(135deg, #ff8db5, #b9a5ff); color: #241b39; }
+    .bars { display: inline-flex; align-items: center; gap: 2px; height: 15px; }
+    .bars i { display: block; width: 3px; height: 5px; border-radius: 3px; background: currentColor; }
+    .playing .bars i { animation: equalize .65s ease-in-out infinite alternate; }
+    .playing .bars i:nth-child(2) { animation-delay: -.4s; }
+    .playing .bars i:nth-child(3) { animation-delay: -.2s; }
+    @keyframes equalize { to { height: 14px; } }
+    @media (max-width: 540px) {
+      body { padding: 20px 11px 100px; }
+      .hero { padding-top: 16px; padding-bottom: 23px; }
+      .letter { border-radius: 21px; }
+      .letter p { line-height: 1.78; }
+      .letter::before { letter-spacing: .35em; }
+      .music { right: 13px; bottom: 13px; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; scroll-behavior: auto !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <span class="sparkle s1">✧</span><span class="sparkle s2">✦</span>
+  <span class="sparkle s3">♡</span><span class="sparkle s4">✧</span>
+
+  <div class="wrap">
+    <header class="hero">
+      <div class="eyebrow">✦ a little new year surprise ✦</div>
+      <h1>HAPPY NEW YEAR,<br>ANA! 🎀</h1>
+      <p class="subtitle">A new year, a random little plot twist, and lots more memories to make.</p>
+      <div class="date-pill">12.12.2026 → 2027 ✨</div>
+    </header>
+
+    <main class="letter">
+      <p class="greeting">HAPPY NEW YEAR ANAAAAA 😭🎀</p>
+
+      <p>Okay so where do I even start lmao. It's actually crazy how someone I met on 12th December, through a literal Minecraft server, ended up becoming such a fun part of my everyday life in such a short time. Like genuinely, who would've thought that one random encounter on Discord would turn into so many endless conversations, absolutely unserious arguments, and those all-night VCs where we somehow manage to talk about everything and absolutely nothing at the same time :sob:. And the funniest part is that we're literally on VC right now while the year is changing, which makes this whole thing even more special in its own little way. From being complete strangers to having our own jokes, random references, a whole collection of memories in just a few weeks, I think that's pretty cool.</p>
+
+      <p>I hope this new year brings you an unreasonable amount of happiness and good health, peace, success, good food, unlimited hot chocolate and obv an endless supply of your favourite tea (the sticker deserves its own appreciation at this point, considering I literally added it because of you on insta 😭 ). I hope you get to experience so many beautiful things, meet wonderful people, achieve everything you've been working towards and have countless reasons to smile. And PLEASE, for the love of everything, stop being so unnecessarily mean to yourself. You're not dumb, you're not some horrible rude person, you're not unattractive and you're definitely not the walking collection of red flags you sometimes advertise yourself as 💀. You're allowed to have flaws, be a little chaotic, say questionable things, have your moments and still be a genuinely wonderful person. Also, your chubby-cheek allegations are NOT a crime, so stop acting like they're something to defend yourself against 😭.</p>
+
+      <p>Anyway, thank you for making these last few weeks so entertaining. Thank you for the games, the conversations, the random yap sessions, the late-night VCs, the laughs and all the little moments that somehow became part of my routine. Thank you for being your weird, chaotic, occasionally questionable self (affectionately, don't let this compliment get to your head). I genuinely hope we get to make a whole lot more memories this year, discover more games, have more ridiculous conversations, stay up at unreasonable hours and continue our very professional (International business management ) of wasting time together. May your Minecraft worlds be peaceful, your WiFi never betray you, your tea always be perfect, your hot chocolate never get cold, You're Lovely, Silly, cheerful, living life like how you want to, chill and respectfull, as u should be respected sm more goddess ji. ( Ananya : Goddess parvati).</p>
+
+      <p>Here's to 2027, Ana. A whole new year of possibilities, questionable decisions, spontaneous adventures and hopefully a ridiculous amount of laughter. I'm really glad that December 12 happened. Wouldn't have wanted to miss this little unexpected chapter.</p>
+
+      <p>HAPPY NEW YEAR ONCE AGAIN, YOU LITTLE (5'5 btw) MENACE. TAKE CARE OF YOURSELF, BE HAPPY, AND PLEASE DON'T FORGET THAT YOU'RE PRETTY AND PRETTY GREAT AND WOULD LOVE TO BE YOUR LIFETIME KILSANE WALA PERSON🫵🏻😭❤️</p>
+
+      <section class="special">
+        <p>12.12.2026 — the day Minecraft accidentally introduced me to one of my favourite plot twists of the year.<br><br><span class="achievement">Achievement unlocked: Ana found. 🎀</span></p>
+      </section>
+    </main>
+    <div class="footer">made with ✦ and a little bit of Minecraft luck</div>
+  </div>
+
+  <button class="music" id="musicButton" type="button" aria-label="Play music" aria-pressed="false">
+    <span class="music-icon"><span class="bars"><i></i><i></i><i></i></span></span>
+    <span id="musicLabel">Play the little tune</span>
+  </button>
+
+  <script>
+    // Original, lightweight chiptune-style loop made with Web Audio; no external song file.
+    let audioContext = null;
+    let master = null;
+    let loopTimer = null;
+    let playing = false;
+    let step = 0;
+    const button = document.getElementById('musicButton');
+    const label = document.getElementById('musicLabel');
+    const melody = [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880, 698.46, 523.25, 659.25, 783.99, 1046.5, 880, 783.99, 659.25, 587.33];
+
+    function note(freq, start, duration, volume = 0.10, type = 'sine') {
+      const osc = audioContext.createOscillator();
+      const gain = audioContext.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, start);
+      gain.gain.setValueAtTime(0.0001, start);
+      gain.gain.exponentialRampToValueAtTime(volume, start + 0.025);
+      gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+      osc.connect(gain); gain.connect(master);
+      osc.start(start); osc.stop(start + duration + 0.03);
+    }
+    function tick() {
+      if (!audioContext || !playing) return;
+      const now = audioContext.currentTime;
+      const freq = melody[step % melody.length];
+      note(freq, now, 0.26, 0.075, 'triangle');
+      if (step % 4 === 0) note(melody[(step + 4) % melody.length] / 2, now, 0.48, 0.035, 'sine');
+      step++;
+    }
+    async function startMusic() {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) { label.textContent = 'Music unavailable'; return; }
+      if (!audioContext) {
+        audioContext = new AudioCtx();
+        master = audioContext.createGain();
+        master.gain.value = 0.55;
+        master.connect(audioContext.destination);
+      }
+      await audioContext.resume();
+      playing = true;
+      tick();
+      loopTimer = window.setInterval(tick, 330);
+      button.classList.add('playing');
+      button.setAttribute('aria-pressed', 'true');
+      button.setAttribute('aria-label', 'Stop music');
+      label.textContent = 'Music is playing · pause';
+    }
+    function stopMusic() {
+      playing = false;
+      if (loopTimer) window.clearInterval(loopTimer);
+      loopTimer = null;
+      if (master && audioContext) master.gain.setTargetAtTime(0.0001, audioContext.currentTime, 0.04);
+      button.classList.remove('playing');
+      button.setAttribute('aria-pressed', 'false');
+      button.setAttribute('aria-label', 'Play music');
+      label.textContent = 'Play the little tune';
+    }
+    button.addEventListener('click', async () => {
+      if (playing) stopMusic();
+      else {
+        if (master && audioContext) master.gain.setTargetAtTime(0.55, audioContext.currentTime, 0.04);
+        await startMusic();
+      }
+    });
+    // Try immediately. Browsers may block audible autoplay until the visitor interacts.
+    window.addEventListener('load', () => { startMusic().catch(() => { label.textContent = 'Tap to start the music'; }); });
+  </script>
+</body>
+</html>
